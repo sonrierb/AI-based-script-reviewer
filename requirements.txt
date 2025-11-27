@@ -1,0 +1,10 @@
+groq
+python-dotenv
+streamlit
+fastapi
+uvicorn
+requests
+beautifulsoup4
+numpy
+
+
